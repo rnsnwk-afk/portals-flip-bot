@@ -1,4 +1,17 @@
-# Флип-бот NFT-подарков
+<div align="center">
+
+# Portals Flip Bot
+
+**Следит за новыми лотами NFT-подарков на Portals и присылает выгодные в личку**
+
+![Python](https://img.shields.io/badge/Python%203.11+-3776AB?logo=python&logoColor=white)
+![aiogram 3](https://img.shields.io/badge/aiogram%203-2CA5E0?logo=telegram&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+</div>
+
+## О проекте
 
 Следит за новыми лотами на Portals и пишет тебе в личку, когда подарок выставлен
 заметно дешевле **следующего по цене лота той же модели** (если других лотов этой
