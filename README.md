@@ -47,7 +47,7 @@ python main.py
 - **вручную:** вставь в `PORTALS_AUTH` заголовок `Authorization: tma ...` из
   DevTools (web.telegram.org → @portals). Такой токен протухает.
 
-## Как ищутся сделки
+## <a><img src="docs/readme/chart.svg" width="35" alt="" align="absmiddle"></a>Как ищутся сделки
 1. Раз в `interval` секунд бот берёт 50 последних выставленных лотов.
 2. Лоты дороже текущего флора коллекции (кэш 3 мин) сразу отбрасываются.
 3. Для остальных ищет самый дешёвый **другой** лот коллекции (или модели в `/mode model`). Это «след. флор».
@@ -57,22 +57,22 @@ python main.py
 При старте бот запоминает текущие лоты и не присылает по ним уведомления. Одна и та
 же пара «лот + цена» не присылается дважды, даже после перезапуска.
 
-## Команды
+## <a><img src="docs/readme/chat.svg" width="35" alt="" align="absmiddle"></a>Команды
 `/status`, `/settings`, `/set discount|profit|minprice|maxprice|interval <число>`, `/fee mrkt 2`,
 `/only Plush Pepe, Toy Bear`, `/all`, `/pause`, `/resume`
 
-## Новый маркет
+## <a><img src="docs/readme/tag.svg" width="35" alt="" align="absmiddle"></a>Новый маркет
 Наследуй `markets/base.py:Market` (4 метода: `fetch_latest`, `cached_floor`,
 `reference`, `buttons`) и добавь экземпляр в список `markets` в `main.py`. Сканер,
 дедупликация и уведомления общие.
 
-## Важно
+## <a><img src="docs/readme/book.svg" width="35" alt="" align="absmiddle"></a>Важно
 API Portals неофициальный. Проверено вживую 01.12.2026:
 - домен сменился с `portals-market.com` на `portal-market.com`;
 - фильтр по названию коллекции больше не работает, вместо него `collection_ids=<uuid>`;
 - при частых запросах API отвечает 429, поэтому между запросами пауза 0.7 с.
 
-## Арбитраж между маркетами
+## <a><img src="docs/readme/chart.svg" width="35" alt="" align="absmiddle"></a>Арбитраж между маркетами
 Раз в минуту бот сравнивает флоры одних и тех же коллекций на Portals и MRKT. Если
 выгодно купить на одном маркете и продать на другом, присылает «🔁 Арбитраж A → B».
 
