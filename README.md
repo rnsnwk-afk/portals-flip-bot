@@ -12,7 +12,12 @@
 
 <p align="center"><strong>Следит за новыми лотами NFT-подарков на Portals и присылает выгодные в личку</strong></p>
 
-<p align="center"><sub>Python · aiogram 3 · SQLite · <a href="LICENSE">MIT</a></sub></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white" alt="aiogram 3">
+  <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT"></a>
+</p>
 
 ## <a><img src="docs/readme/portal.svg" width="35" alt="" align="absmiddle"></a>О проекте
 
